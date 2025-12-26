@@ -1,0 +1,548 @@
+---
+
+additional_params:
+  parcels:
+  - cluster_ref:
+      cluster_name: Cluster 1
+      display_name: Cluster 1
+    description: null
+    display_name: null
+    product: CDH
+    stage: ACTIVATED
+    state: null
+    version: 7.3.1-1.cdh7.3.1.p600.72924550
+  - cluster_ref:
+      cluster_name: Cluster 1
+      display_name: Cluster 1
+    description: null
+    display_name: null
+    product: ECS
+    stage: DOWNLOADED
+    state: null
+    version: 1.5.5-h2000-b109-ecs-1.5.5-h2000-b109.p0.72968492
+  - cluster_ref:
+      cluster_name: Cluster 1
+      display_name: Cluster 1
+    description: null
+    display_name: null
+    product: ACCUMULO
+    stage: UNAVAILABLE
+    state: null
+    version: 1.9.2-1.ACCUMULO6.1.0.p0.908695
+  - cluster_ref:
+      cluster_name: Cluster 1
+      display_name: Cluster 1
+    description: null
+    display_name: null
+    product: SPARK3
+    stage: AVAILABLE_REMOTELY
+    state: null
+    version: 3.3.0.3.3.7180.0-274-1.p0.31212967
+  - cluster_ref:
+      cluster_name: Cluster 1
+      display_name: Cluster 1
+    description: null
+    display_name: null
+    product: SPARK3
+    stage: AVAILABLE_REMOTELY
+    state: null
+    version: 3.3.2.3.3.7190.0-91-1.p0.45265883
+ambari: null
+cloudera_manager:
+  cm_hosts: []
+  host: vc0511.halxg.cloudera.com
+  lb_host: null
+  password: admin
+  path: /api/v32
+  port: 7183
+  scheme: https
+  username: admin
+cluster_creator_params:
+  api_version: v4
+  cloudera_manager.gbn: '0'
+  cloudera_manager.version: 7.13.1
+  component.name: nfqe-cde
+  generated.cloud_platform: yarn
+  generated.cloudera_manager.parcel_version: 7.3.1-1.cdh7.3.1.p600.72924550
+  generated.cloudera_manager.parcels_url: http://cloudera-build-us-west-1.vpc.cloudera.com/s3/build/72924550/cdh/7.x/parcels
+  generated.cluster_name: Cluster 1
+  generated.cluster_type: cluster
+  generated.deployment_tool: cdep
+  generated.path.shared_volume: /shared-volume
+  generated.user.name: bdesu
+  manager: cloudera_manager
+  multicluster.group.index: '2'
+  multicluster.group.total: '1'
+  multicluster.index: '1'
+  multicluster.total: '1'
+  operating_system: redhat810
+  security: kerberos
+  system_under_test_version: CDH-7.3.1
+cluster_name: Cluster 1
+deployment_tool: cdep
+dex_params: null
+dfx_params: null
+dwx_params: null
+hosts:
+- name: vc0511.halxg.cloudera.com
+  private_ip: 10.17.211.21
+  public_ip: null
+- name: vc0512.halxg.cloudera.com
+  private_ip: 10.17.211.22
+  public_ip: null
+- name: vc0513.halxg.cloudera.com
+  private_ip: 10.17.211.23
+  public_ip: null
+- name: vc0514.halxg.cloudera.com
+  private_ip: 10.17.211.24
+  public_ip: null
+- name: vc0515.halxg.cloudera.com
+  private_ip: 10.17.211.25
+  public_ip: null
+- name: vc0516.halxg.cloudera.com
+  private_ip: 10.17.211.26
+  public_ip: null
+- name: vc0517.halxg.cloudera.com
+  private_ip: 10.17.211.27
+  public_ip: null
+- name: vc0518.halxg.cloudera.com
+  private_ip: 10.17.211.28
+  public_ip: null
+- name: vc0519.halxg.cloudera.com
+  private_ip: 10.17.211.29
+  public_ip: null
+- name: vc0520.halxg.cloudera.com
+  private_ip: 10.17.211.30
+  public_ip: null
+manager: cloudera_manager
+mlx_params: null
+odx_params: null
+operating_system: redhat810
+security: kerberos
+services:
+  ATLAS-1-ATLAS_SERVER-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  HBASE-1-GATEWAY-BASE:
+    hosts:
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    version: null
+  HBASE-1-HBASETHRIFTSERVER-BASE:
+    hosts:
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    version: null
+  HBASE-1-MASTER-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  HBASE-1-REGIONSERVER-1:
+    hosts:
+    - name: vc0520.halxg.cloudera.com
+      ports: []
+    - name: vc0519.halxg.cloudera.com
+      ports: []
+    version: null
+  HBASE-1-REGIONSERVER-2:
+    hosts:
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    version: null
+  HBASE-1-REGIONSERVER-BASE:
+    hosts:
+    - name: vc0516.halxg.cloudera.com
+      ports: []
+    - name: vc0517.halxg.cloudera.com
+      ports: []
+    - name: vc0513.halxg.cloudera.com
+      ports: []
+    - name: vc0518.halxg.cloudera.com
+      ports: []
+    - name: vc0515.halxg.cloudera.com
+      ports: []
+    - name: vc0512.halxg.cloudera.com
+      ports: []
+    version: null
+  HDFS-1-BALANCER-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  HDFS-1-DATANODE-BASE:
+    hosts:
+    - name: vc0515.halxg.cloudera.com
+      ports: []
+    - name: vc0517.halxg.cloudera.com
+      ports: []
+    - name: vc0518.halxg.cloudera.com
+      ports: []
+    - name: vc0520.halxg.cloudera.com
+      ports: []
+    - name: vc0512.halxg.cloudera.com
+      ports: []
+    - name: vc0516.halxg.cloudera.com
+      ports: []
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    - name: vc0513.halxg.cloudera.com
+      ports: []
+    - name: vc0519.halxg.cloudera.com
+      ports: []
+    version: null
+  HDFS-1-GATEWAY-BASE:
+    hosts:
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    version: null
+  HDFS-1-NAMENODE-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  HDFS-1-NFSGATEWAY-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  HDFS-1-SECONDARYNAMENODE-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  HIVE-1-GATEWAY-BASE:
+    hosts:
+    - name: vc0518.halxg.cloudera.com
+      ports: []
+    - name: vc0520.halxg.cloudera.com
+      ports: []
+    - name: vc0512.halxg.cloudera.com
+      ports: []
+    - name: vc0519.halxg.cloudera.com
+      ports: []
+    - name: vc0513.halxg.cloudera.com
+      ports: []
+    - name: vc0515.halxg.cloudera.com
+      ports: []
+    - name: vc0516.halxg.cloudera.com
+      ports: []
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    - name: vc0517.halxg.cloudera.com
+      ports: []
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  HIVE-1-HIVEMETASTORE-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  HIVE_ON_TEZ-1-GATEWAY-BASE:
+    hosts:
+    - name: vc0517.halxg.cloudera.com
+      ports: []
+    - name: vc0518.halxg.cloudera.com
+      ports: []
+    - name: vc0519.halxg.cloudera.com
+      ports: []
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    - name: vc0512.halxg.cloudera.com
+      ports: []
+    - name: vc0513.halxg.cloudera.com
+      ports: []
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    - name: vc0520.halxg.cloudera.com
+      ports: []
+    - name: vc0515.halxg.cloudera.com
+      ports: []
+    - name: vc0516.halxg.cloudera.com
+      ports: []
+    version: null
+  HIVE_ON_TEZ-1-HIVESERVER2-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  KAFKA-1-GATEWAY-BASE:
+    hosts:
+    - name: vc0517.halxg.cloudera.com
+      ports: []
+    - name: vc0516.halxg.cloudera.com
+      ports: []
+    - name: vc0515.halxg.cloudera.com
+      ports: []
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    - name: vc0520.halxg.cloudera.com
+      ports: []
+    - name: vc0519.halxg.cloudera.com
+      ports: []
+    - name: vc0518.halxg.cloudera.com
+      ports: []
+    version: null
+  KAFKA-1-KAFKA_BROKER-BASE:
+    hosts:
+    - name: vc0512.halxg.cloudera.com
+      ports: []
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    - name: vc0513.halxg.cloudera.com
+      ports: []
+    version: null
+  KAFKA-1-KAFKA_CONNECT-BASE:
+    hosts:
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    - name: vc0512.halxg.cloudera.com
+      ports: []
+    - name: vc0513.halxg.cloudera.com
+      ports: []
+    version: null
+  KNOX-1-KNOX_GATEWAY-BASE:
+    hosts:
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    version: null
+  LIVY_FOR_SPARK3-1-GATEWAY-BASE:
+    hosts:
+    - name: vc0519.halxg.cloudera.com
+      ports: []
+    - name: vc0518.halxg.cloudera.com
+      ports: []
+    - name: vc0515.halxg.cloudera.com
+      ports: []
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    - name: vc0517.halxg.cloudera.com
+      ports: []
+    - name: vc0516.halxg.cloudera.com
+      ports: []
+    - name: vc0520.halxg.cloudera.com
+      ports: []
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    - name: vc0513.halxg.cloudera.com
+      ports: []
+    - name: vc0512.halxg.cloudera.com
+      ports: []
+    version: null
+  LIVY_FOR_SPARK3-1-LIVY_SERVER_FOR_SPARK3-BASE:
+    hosts:
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    version: null
+  OOZIE-1-OOZIE_SERVER-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  OZONE-1-GATEWAY-BASE:
+    hosts:
+    - name: vc0515.halxg.cloudera.com
+      ports: []
+    - name: vc0520.halxg.cloudera.com
+      ports: []
+    - name: vc0519.halxg.cloudera.com
+      ports: []
+    - name: vc0516.halxg.cloudera.com
+      ports: []
+    - name: vc0512.halxg.cloudera.com
+      ports: []
+    - name: vc0517.halxg.cloudera.com
+      ports: []
+    - name: vc0513.halxg.cloudera.com
+      ports: []
+    - name: vc0518.halxg.cloudera.com
+      ports: []
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  OZONE-1-HTTPFS_GATEWAY-BASE:
+    hosts:
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    version: null
+  OZONE-1-OZONE_DATANODE-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    - name: vc0515.halxg.cloudera.com
+      ports: []
+    - name: vc0517.halxg.cloudera.com
+      ports: []
+    - name: vc0518.halxg.cloudera.com
+      ports: []
+    - name: vc0520.halxg.cloudera.com
+      ports: []
+    - name: vc0519.halxg.cloudera.com
+      ports: []
+    - name: vc0512.halxg.cloudera.com
+      ports: []
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    - name: vc0516.halxg.cloudera.com
+      ports: []
+    - name: vc0513.halxg.cloudera.com
+      ports: []
+    version: null
+  OZONE-1-OZONE_MANAGER-BASE:
+    hosts:
+    - name: vc0519.halxg.cloudera.com
+      ports: []
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    - name: vc0520.halxg.cloudera.com
+      ports: []
+    version: null
+  OZONE-1-OZONE_PROMETHEUS-BASE:
+    hosts:
+    - name: vc0520.halxg.cloudera.com
+      ports: []
+    version: null
+  OZONE-1-OZONE_RECON-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  OZONE-1-S3_GATEWAY-BASE:
+    hosts:
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    version: null
+  OZONE-1-STORAGE_CONTAINER_MANAGER-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  PHOENIX-1-PHOENIX_QUERY_SERVER-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  RANGER-1-RANGER_ADMIN-BASE:
+    hosts:
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    version: null
+  RANGER-1-RANGER_TAGSYNC-BASE:
+    hosts:
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    version: null
+  RANGER-1-RANGER_USERSYNC-BASE:
+    hosts:
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    version: null
+  SOLR-1-SOLR_SERVER-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  SPARK3_ON_YARN-1-GATEWAY-BASE:
+    hosts:
+    - name: vc0520.halxg.cloudera.com
+      ports: []
+    - name: vc0513.halxg.cloudera.com
+      ports: []
+    - name: vc0512.halxg.cloudera.com
+      ports: []
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    - name: vc0517.halxg.cloudera.com
+      ports: []
+    - name: vc0516.halxg.cloudera.com
+      ports: []
+    - name: vc0515.halxg.cloudera.com
+      ports: []
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    - name: vc0519.halxg.cloudera.com
+      ports: []
+    - name: vc0518.halxg.cloudera.com
+      ports: []
+    version: null
+  SPARK3_ON_YARN-1-SPARK3_YARN_HISTORY_SERVER-BASE:
+    hosts:
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    version: null
+  TEZ-1-GATEWAY-BASE:
+    hosts:
+    - name: vc0519.halxg.cloudera.com
+      ports: []
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    - name: vc0517.halxg.cloudera.com
+      ports: []
+    - name: vc0512.halxg.cloudera.com
+      ports: []
+    - name: vc0518.halxg.cloudera.com
+      ports: []
+    - name: vc0520.halxg.cloudera.com
+      ports: []
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    - name: vc0515.halxg.cloudera.com
+      ports: []
+    - name: vc0516.halxg.cloudera.com
+      ports: []
+    - name: vc0513.halxg.cloudera.com
+      ports: []
+    version: null
+  YARN-1-GATEWAY-BASE:
+    hosts:
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    version: null
+  YARN-1-JOBHISTORY-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  YARN-1-NODEMANAGER-1:
+    hosts:
+    - name: vc0519.halxg.cloudera.com
+      ports: []
+    - name: vc0520.halxg.cloudera.com
+      ports: []
+    version: null
+  YARN-1-NODEMANAGER-2:
+    hosts:
+    - name: vc0511.halxg.cloudera.com
+      ports: []
+    version: null
+  YARN-1-NODEMANAGER-BASE:
+    hosts:
+    - name: vc0512.halxg.cloudera.com
+      ports: []
+    - name: vc0515.halxg.cloudera.com
+      ports: []
+    - name: vc0516.halxg.cloudera.com
+      ports: []
+    - name: vc0517.halxg.cloudera.com
+      ports: []
+    - name: vc0513.halxg.cloudera.com
+      ports: []
+    - name: vc0518.halxg.cloudera.com
+      ports: []
+    version: null
+  YARN-1-RESOURCEMANAGER-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+  ZOOKEEPER-1-SERVER-BASE:
+    hosts:
+    - name: vc0514.halxg.cloudera.com
+      ports: []
+    version: null
+version: 7.3.1
