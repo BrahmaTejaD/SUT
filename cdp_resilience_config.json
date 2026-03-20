@@ -1,0 +1,21 @@
+{
+    "CM": {
+        "start_timeout_mins": 30,
+        "api": {
+          "command_timeout_mins": 15,
+          "timeout_mins": 8,
+          "api_client_command_timeout_secs": 1500
+        },
+        "agent": {
+          "good_health_wait_mins": 5,
+          "heartbeat_wait_secs": 1500,
+          "health_check_retries": 1,
+          "health_checks_to_wait_on": ["HOST_SCM_HEALTH", "HOST_CLOCK_OFFSET"]
+        },
+        "mgmt": {
+          "good_health_wait_mins": 15
+        },
+        "run_service_timeout_mins": 20
+    }
+  }
+  
